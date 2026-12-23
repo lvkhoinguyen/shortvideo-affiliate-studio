@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --studio-shell: #0e0f12;
+  --studio-sidebar: #14161b;
+  --studio-surface: #1a1d24;
+  --studio-elevated: #222630;
+  --studio-hover: #292e3b;
+  --studio-border: rgba(255, 255, 255, 0.08);
+  --studio-border-strong: rgba(255, 255, 255, 0.14);
+  --studio-text: #f4f5f7;
+  --studio-muted: #8e95a5;
+  --studio-coral: #ff5a36;
+  --studio-coral-hover: #ff6e4d;
+  --studio-emerald: #10b981;
+  --studio-amber: #f59e0b;
+  --studio-rose: #f43f5e;
+  --font-sans: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--studio-shell);
+    color: var(--studio-text);
+    font-family: var(--font-sans);
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  select option {
+    background-color: #1a1d24;
+    color: #f4f5f7;
+  }
+}
+
+/* Custom Obsidian Cinema Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0d0e11;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #292a2d;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3b3e46;
+}
+
+/* Stitch Obsidian Cinema Studio Primitives */
+.studio-card {
+  background-color: var(--studio-surface);
+  border: 1px solid var(--studio-border);
+  border-radius: 0.75rem;
+}
+
+.studio-subcard {
+  background-color: #13151a;
+  border: 1px solid var(--studio-border);
+  border-radius: 0.625rem;
+}
+
+.studio-input {
+  background-color: #0e0f12;
+  border: 1px solid var(--studio-border);
+  color: var(--studio-text);
+  border-radius: 0.5rem;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.studio-input:focus {
+  outline: none;
+  border-color: var(--studio-coral);
+  box-shadow: 0 0 0 1px rgba(255, 90, 54, 0.35);
+}
+
+.studio-btn-primary {
+  background-color: var(--studio-coral);
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 0.5rem;
+  transition: background-color 150ms ease, transform 120ms ease, opacity 150ms ease;
+}
+
+.studio-btn-primary:hover:not(:disabled) {
+  background-color: var(--studio-coral-hover);
+}
+
+.studio-btn-primary:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.studio-btn-ghost {
+  background-color: var(--studio-elevated);
+  border: 1px solid var(--studio-border);
+  color: var(--studio-text);
+  font-weight: 500;
+  border-radius: 0.5rem;
+  transition: background-color 150ms ease, border-color 150ms ease, transform 120ms ease;
+}
+
+.studio-btn-ghost:hover:not(:disabled) {
+  background-color: var(--studio-hover);
+  border-color: var(--studio-border-strong);
+}
+
+.studio-btn-ghost:active:not(:disabled) {
+  transform: scale(0.98);
+}

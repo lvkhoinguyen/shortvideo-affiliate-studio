@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ShortVideo 9:16 Studio — Desktop Post-Production Workstation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-primary-container": "#5a0c00",
+            "inverse-on-surface": "#303034",
+            "tertiary-fixed-dim": "#ffb95f",
+            "on-secondary-fixed-variant": "#005236",
+            "on-surface": "#e3e2e6",
+            "surface": "#121316",
+            "background": "#121316",
+            "secondary-fixed-dim": "#4edea3",
+            "surface-container": "#1f1f23",
+            "on-tertiary": "#472a00",
+            "on-background": "#e3e2e6",
+            "secondary-container": "#00a572",
+            "tertiary-fixed": "#ffddb8",
+            "inverse-surface": "#e3e2e6",
+            "outline-variant": "#5b403a",
+            "surface-bright": "#38393c",
+            "on-primary-fixed": "#3d0600",
+            "primary-container": "#ff5a36",
+            "tertiary": "#ffb95f",
+            "primary": "#ffb4a3",
+            "on-secondary-container": "#00311f",
+            "on-error-container": "#ffdad6",
+            "inverse-primary": "#b52603",
+            "on-tertiary-fixed-variant": "#653e00",
+            "on-error": "#690005",
+            "surface-container-low": "#1b1b1f",
+            "on-secondary": "#003824",
+            "primary-fixed-dim": "#ffb4a3",
+            "surface-variant": "#343538",
+            "surface-container-high": "#292a2d",
+            "error-container": "#93000a",
+            "surface-container-highest": "#343538",
+            "on-surface-variant": "#e3beb6",
+            "on-tertiary-container": "#402500",
+            "surface-tint": "#ffb4a3",
+            "error": "#ffb4ab",
+            "primary-fixed": "#ffdad2",
+            "surface-container-lowest": "#0d0e11",
+            "on-tertiary-fixed": "#2a1700",
+            "secondary-fixed": "#6ffbbe",
+            "surface-dim": "#121316",
+            "on-primary": "#630f00",
+            "on-primary-fixed-variant": "#8c1900",
+            "tertiary-container": "#cc8200",
+            "secondary": "#4edea3",
+            "outline": "#aa8982",
+            "on-secondary-fixed": "#002113"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "gutter": "1rem",
+            "space-lg": "1.5rem",
+            "space-xs": "0.25rem",
+            "space-xl": "2rem",
+            "margin": "1.5rem",
+            "space-sm": "0.5rem"
+          },
+          "fontFamily": {
+            "headline-md": [
+              "Plus Jakarta Sans"
+            ],
+            "body-lg": [
+              "Plus Jakarta Sans"
+            ],
+            "body-md": [
+              "Plus Jakarta Sans"
+            ],
+            "label-mono-md": [
+              "JetBrains Mono"
+            ],
+            "headline-sm": [
+              "Plus Jakarta Sans"
+            ],
+            "title-md": [
+              "Plus Jakarta Sans"
+            ],
+            "label-lg": [
+              "Plus Jakarta Sans"
+            ],
+            "headline-lg": [
+              "Plus Jakarta Sans"
+            ],
+            "body-sm": [
+              "Plus Jakarta Sans"
+            ],
+            "label-mono-sm": [
+              "JetBrains Mono"
+            ]
+          },
+          "fontSize": {
+            "headline-md": [
+              "24px",
+              {
+                "lineHeight": "32px",
+                "letterSpacing": "-0.015em",
+                "fontWeight": "600"
+              }
+            ],
+            "body-lg": [
+              "15px",
+              {
+                "lineHeight": "24px",
+                "fontWeight": "400"
+              }
+            ],
+            "body-md": [
+              "13px",
+              {
+                "lineHeight": "20px",
+                "fontWeight": "400"
+              }
+            ],
+            "label-mono-md": [
+              "12px",
+              {
+                "lineHeight": "16px",
+                "letterSpacing": "0.02em",
+                "fontWeight": "500"
+              }
+            ],
+            "headline-sm": [
+              "18px",
+              {
+                "lineHeight": "26px",
+                "letterSpacing": "-0.01em",
+                "fontWeight": "600"
+              }
+            ],
+            "title-md": [
+              "15px",
+              {
+                "lineHeight": "22px",
+                "fontWeight": "600"
+              }
+            ],
+            "label-lg": [
+              "13px",
+              {
+                "lineHeight": "18px",
+                "fontWeight": "500"
+              }
+            ],
+            "headline-lg": [
+              "32px",
+              {
+                "lineHeight": "40px",
+                "letterSpacing": "-0.02em",
+                "fontWeight": "600"
+              }
+            ],
+            "body-sm": [
+              "12px",
+              {
+                "lineHeight": "18px",
+                "fontWeight": "400"
+              }
+            ],
+            "label-mono-sm": [
+              "11px",
+              {
+                "lineHeight": "14px",
+                "letterSpacing": "0.03em",
+                "fontWeight": "400"
+              }
+            ]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0d0e11;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #292a2d;
+      border-radius: 3px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #38393c;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+    }
+  </style>
+</head>
+<body class="bg-surface-container-lowest text-on-surface font-body-md text-body-md antialiased selection:bg-primary-container selection:text-on-primary-fixed overflow-x-hidden">
+<!-- Fixed Left Sidebar (SideNavBar) -->
+<aside class="fixed left-0 top-0 h-screen w-64 flex flex-col justify-between p-4 z-40 bg-surface-container-low dark:bg-surface-container-low border-r border-outline-variant/40 dark:border-outline-variant/40">
+<!-- Top Section: Brand + 5-Stage Pipeline -->
+<div class="flex flex-col gap-5">
+<!-- Brand Header -->
+<div class="flex items-center gap-3 px-1 pt-1">
+<div class="w-8 h-10 rounded-lg bg-primary-container flex items-center justify-center shrink-0 relative">
+<div class="w-4 h-6 border-2 border-on-primary-fixed rounded-sm"></div>
+</div>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-on-surface dark:text-on-surface font-bold tracking-tight">ShortVideo 9:16</span>
+<span class="inline-flex items-center w-fit px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-mono-sm text-label-mono-sm tracking-wider mt-0.5">DESKTOP STUDIO</span>
+</div>
+</div>
+<!-- Vertical 5-Stage Pipeline Stepper -->
+<div class="flex flex-col gap-1">
+<div class="px-2 pb-1.5 flex items-center justify-between">
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant/70">PIPELINE 5 GIAI ĐOẠN</span>
+<span class="font-label-mono-sm text-label-mono-sm text-primary">1/5</span>
+</div>
+<nav class="flex flex-col gap-1" id="pipeline-nav">
+<!-- Stage 1: Active -->
+<button class="stage-btn flex items-center justify-between w-full py-2 pr-2.5 rounded-r-lg text-primary dark:text-primary font-semibold border-l-2 border-primary-container dark:border-primary-container pl-3 bg-surface-container/60 hover:bg-surface-container-high dark:hover:bg-surface-container-high transition-all duration-150 active:scale-95 text-left" data-stage="1">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">explore</span>
+<span class="font-label-lg text-label-lg">1. Tìm nguồn 9:16</span>
+</div>
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+</button>
+<!-- Stage 2 -->
+<button class="stage-btn flex items-center justify-between w-full py-2 pr-2.5 rounded-r-lg text-on-surface-variant dark:text-on-surface-variant pl-3 hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface transition-all duration-150 active:scale-95 text-left" data-stage="2">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-[18px]">description</span>
+<span class="font-label-lg text-label-lg">2. Dịch &amp; Lồng tiếng</span>
+</div>
+<span class="w-1.5 h-1.5 rounded-full bg-surface-bright"></span>
+</button>
+<!-- Stage 3 -->
+<button class="stage-btn flex items-center justify-between w-full py-2 pr-2.5 rounded-r-lg text-on-surface-variant dark:text-on-surface-variant pl-3 hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface transition-all duration-150 active:scale-95 text-left" data-stage="3">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-[18px]">movie_edit</span>
+<span class="font-label-lg text-label-lg">3. Che chữ / Logo</span>
+</div>
+<span class="w-1.5 h-1.5 rounded-full bg-surface-bright"></span>
+</button>
+<!-- Stage 4 -->
+<button class="stage-btn flex items-center justify-between w-full py-2 pr-2.5 rounded-r-lg text-on-surface-variant dark:text-on-surface-variant pl-3 hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface transition-all duration-150 active:scale-95 text-left" data-stage="4">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+<span class="font-label-lg text-label-lg">4. Hậu kỳ OpenCut</span>
+</div>
+<span class="w-1.5 h-1.5 rounded-full bg-surface-bright"></span>
+</button>
+<!-- Stage 5 -->
+<button class="stage-btn flex items-center justify-between w-full py-2 pr-2.5 rounded-r-lg text-on-surface-variant dark:text-on-surface-variant pl-3 hover:bg-surface-container-high dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-on-surface transition-all duration-150 active:scale-95 text-left" data-stage="5">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-[18px]">publish</span>
+<span class="font-label-lg text-label-lg">5. Nhân bản &amp; Xuất</span>
+</div>
+<span class="w-1.5 h-1.5 rounded-full bg-surface-bright"></span>
+</button>
+</nav>
+</div>
+<!-- Recent Jobs (Job gần đây) -->
+<div class="flex flex-col gap-2 pt-2 border-t border-outline-variant/30">
+<div class="px-2 flex items-center justify-between">
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant/70">Job gần đây</span>
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant/50">3</span>
+</div>
+<div class="flex flex-col gap-1.5">
+<!-- Job 1 -->
+<div class="group flex items-center justify-between p-2 rounded-lg bg-surface-container border border-outline-variant/25 hover:border-outline-variant/60 transition-colors">
+<div class="flex flex-col gap-0.5 min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary shrink-0"></span>
+<span class="font-body-sm text-body-sm text-on-surface truncate">Serum_VitaminC_Review</span>
+</div>
+<div class="flex items-center gap-1.5 pl-3">
+<span class="px-1 py-0.2 rounded bg-surface-container-high text-on-surface-variant font-label-mono-sm text-label-mono-sm">Douyin</span>
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant/70">00:34 · 1080x1920</span>
+</div>
+</div>
+<button class="opacity-0 group-hover:opacity-100 p-1 rounded hover:bg-surface-container-high text-on-surface-variant hover:text-error transition-all" title="Xóa job">
+<span class="material-symbols-outlined text-[16px]">delete</span>
+</button>
+</div>
+<!-- Job 2 -->
+<div class="group flex items-center justify-between p-2 rounded-lg bg-surface-container border border-outline-variant/25 hover:border-outline-variant/60 transition-colors">
+<div class="flex flex-col gap-0.5 min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary shrink-0"></span>
+<span class="font-body-sm text-body-sm text-on-surface truncate">Unboxing_Mechanical_KB</span>
+</div>
+<div class="flex items-center gap-1.5 pl-3">
+<span class="px-1 py-0.2 rounded bg-surface-container-high text-on-surface-variant font-label-mono-sm text-label-mono-sm">Bilibili</span>
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant/70">00:48 · 1080x1920</span>
+</div>
+</div>
+<button class="opacity-0 group-hover:opacity-100 p-1 rounded hover:bg-surface-container-high text-on-surface-variant hover:text-error transition-all" title="Xóa job">
+<span class="material-symbols-outlined text-[16px]">delete</span>
+</button>
+</div>
+<!-- Job 3 -->
+<div class="group flex items-center justify-between p-2 rounded-lg bg-surface-container border border-outline-variant/25 hover:border-outline-variant/60 transition-colors">
+<div class="flex flex-col gap-0.5 min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary shrink-0"></span>
+<span class="font-body-sm text-body-sm text-on-surface truncate">Minimal_Desk_Setup_24</span>
+</div>
+<div class="flex items-center gap-1.5 pl-3">
+<span class="px-1 py-0.2 rounded bg-surface-container-high text-on-surface-variant font-label-mono-sm text-label-mono-sm">YT Shorts</span>
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant/70">00:26 · 1080x1920</span>
+</div>
+</div>
+<button class="opacity-0 group-hover:opacity-100 p-1 rounded hover:bg-surface-container-high text-on-surface-variant hover:text-error transition-all" title="Xóa job">
+<span class="material-symbols-outlined text-[16px]">delete</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Footer Toolbar -->
+<div class="flex flex-col gap-2 pt-3 border-t border-outline-variant/30">
+<div class="flex items-center justify-between px-2.5 py-1.5 rounded-lg bg-surface-container border border-outline-variant/30">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-mono-sm text-label-mono-sm text-secondary">FFmpeg Ready</span>
+</div>
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant/60">v6.1</span>
+</div>
+<div class="grid grid-cols-2 gap-1.5">
+<button class="flex items-center justify-center gap-1.5 py-1.5 px-2 rounded-lg bg-surface-container-high hover:bg-surface-bright text-on-surface font-body-sm text-body-sm border border-outline-variant/30 transition-all active:scale-95">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">folder_open</span>
+<span>Mở thư mục</span>
+</button>
+<button class="flex items-center justify-center gap-1.5 py-1.5 px-2 rounded-lg bg-surface-container-high hover:bg-surface-bright text-on-surface font-body-sm text-body-sm border border-outline-variant/30 transition-all active:scale-95">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">settings</span>
+<span>Cài đặt API</span>
+</button>
+</div>
+</div>
+</aside>
+<!-- Main Workspace Shell -->
+<div class="ml-64 min-h-screen flex flex-col bg-surface-container-lowest">
+<!-- Compact Studio Topbar (TopNavBar) -->
+<header class="sticky top-0 z-30 flex justify-between items-center w-full px-6 h-14 bg-surface dark:bg-surface">
+<div class="flex items-center gap-3">
+<h1 class="font-headline-sm text-headline-sm font-bold tracking-tight text-on-surface dark:text-on-surface">
+          Stage 1 · Tìm kiếm &amp; Tuyển chọn Nguồn 9:16
+        </h1>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-surface-container-high border border-outline-variant/40 font-label-mono-sm text-label-mono-sm text-on-surface-variant">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+          9:16 · &lt;= 60s
+        </span>
+</div>
+<div class="flex items-center gap-2.5">
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-primary-container hover:bg-primary-container/90 text-on-primary-fixed font-label-lg text-label-lg font-semibold transition-all active:scale-95">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>New Project</span>
+</button>
+<button class="p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all active:scale-95" title="Bilingual / Language">
+<span class="material-symbols-outlined text-[20px]">translate</span>
+</button>
+<button class="relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all active:scale-95" title="Notifications">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+<span class="absolute top-1.5 right-1.5 w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+</button>
+<div class="w-8 h-8 rounded-full overflow-hidden border border-outline-variant/50 ml-1">
+<img alt="Creator Profile Avatar" class="w-full h-full object-cover" data-alt="Minimalist studio portrait of a Vietnamese video editor wearing matte black headphones in a dimly lit color grading suite, illuminated by a subtle warm coral monitor glow against deep obsidian shadows, editorial photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAhvkOp-gYeepdd_wcBQX59haPZiUp1bywRnRwtbA4piSPZjfyj3K0zQspe5a_w-Q5udpEp1IE-mab1ZpyfasfXIRMZB2Xy7mGkdOPyNEchOXGcg5BLIV-j3StiDEHEhoCLQ9n4xUSc9RECfpHeUGvQ6bE6qUpd0cES0LXeX2xLpx99a5T82YFPySzdfchBoiU1CFwkhoH7beWKZsytNTEODZlOq8P0Mbfmz-n7K8FPaqJnlmciumc079LMXoeHA"/>
+</div>
+</div>
+</header>
+<!-- Main Workspace Canvas -->
+<main class="flex-1 p-6 flex flex-col gap-5 max-w-[1440px] w-full mx-auto">
+<!-- Elevated Command Search Panel -->
+<section class="bg-surface-container rounded-xl border border-outline-variant/40 p-5 flex flex-col gap-4">
+<!-- Top Row: Segmented Mode Switch + Search Input -->
+<div class="flex flex-col lg:flex-row items-stretch lg:items-center gap-3">
+<!-- Segmented Mode Switch -->
+<div class="inline-flex p-1 rounded-lg bg-surface-container-lowest border border-outline-variant/30 shrink-0">
+<button class="mode-switch-btn px-3.5 py-1.5 rounded-md bg-surface-container-high text-on-surface font-label-lg text-label-lg font-semibold transition-all" id="mode-keyword">
+              Từ khóa
+            </button>
+<button class="mode-switch-btn px-3.5 py-1.5 rounded-md text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg transition-all" id="mode-image">
+              Phân tích ảnh AI
+            </button>
+</div>
+<!-- Sleek Search Input Bar -->
+<div class="flex-1 flex items-center gap-2">
+<div class="relative flex-1">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]">search</span>
+<input class="w-full pl-10 pr-4 py-2 rounded-lg bg-surface-container-lowest border border-outline-variant/40 text-on-surface placeholder:text-on-surface-variant/50 font-body-md text-body-md focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-all" id="search-input" placeholder="Nhập từ khóa sản phẩm, niche hoặc dán link video..." type="text" value="Skincare serum review aesthetic 9:16"/>
+</div>
+<button class="px-5 py-2 rounded-lg bg-primary-container hover:bg-primary-container/90 text-on-primary-fixed font-label-lg text-label-lg font-semibold flex items-center gap-2 shrink-0 transition-all active:scale-95">
+<span>Tìm kiếm</span>
+</button>
+</div>
+</div>
+<!-- Bottom Row: Platform Filter Pills + Compact Toggles -->
+<div class="flex flex-col xl:flex-row xl:items-center justify-between gap-4 pt-2 border-t border-outline-variant/25">
+<!-- Platform Filter Pills (Multi-select) -->
+<div class="flex flex-wrap items-center gap-2">
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant/70 mr-1">NGUỒN:</span>
+<button class="platform-pill active inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container-high border border-primary-container/60 text-on-surface font-body-sm text-body-sm transition-all">
+<span class="w-2 h-2 rounded-full bg-error"></span>
+<span>YouTube Shorts</span>
+</button>
+<button class="platform-pill active inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container-high border border-primary-container/60 text-on-surface font-body-sm text-body-sm transition-all">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span>Douyin 抖音</span>
+</button>
+<button class="platform-pill active inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container-high border border-primary-container/60 text-on-surface font-body-sm text-body-sm transition-all">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span>Bilibili B站</span>
+</button>
+<button class="platform-pill inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container-lowest border border-outline-variant/40 text-on-surface-variant hover:text-on-surface font-body-sm text-body-sm transition-all">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+<span>FB Ads</span>
+</button>
+</div>
+<!-- Clean Compact Toggles -->
+<div class="flex flex-wrap items-center gap-4">
+<label class="inline-flex items-center gap-2 cursor-pointer select-none">
+<input checked="" class="rounded bg-surface-container-lowest border-outline-variant/60 text-primary-container focus:ring-primary-container focus:ring-offset-0" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Tự dịch từ khóa sang tiếng Trung (Bilibili / Douyin)</span>
+</label>
+<label class="inline-flex items-center gap-2 cursor-pointer select-none">
+<input checked="" class="rounded bg-surface-container-lowest border-outline-variant/60 text-primary-container focus:ring-primary-container focus:ring-offset-0" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Bilibili: tự crop 16:9 -&gt; 9:16</span>
+</label>
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-surface-container-lowest border border-outline-variant/30">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Số kết quả / nguồn:</span>
+<span class="font-label-mono-md text-label-mono-md text-on-surface font-semibold">10</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Results Toolbar -->
+<section class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+<div class="flex flex-wrap items-center gap-2.5">
+<span class="font-title-md text-title-md text-on-surface">Tìm thấy <span class="font-label-mono-md text-label-mono-md text-primary">30</span> video 9:16</span>
+<div class="h-4 w-px bg-outline-variant/40"></div>
+<div class="flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded-full bg-surface-container border border-outline-variant/30 font-label-mono-sm text-label-mono-sm text-on-surface-variant">Douyin: 12</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container border border-outline-variant/30 font-label-mono-sm text-label-mono-sm text-on-surface-variant">YT Shorts: 10</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container border border-outline-variant/30 font-label-mono-sm text-label-mono-sm text-on-surface-variant">Bilibili: 8</span>
+</div>
+</div>
+<!-- Active Platform Filter Tabs -->
+<div class="inline-flex items-center gap-1 p-1 rounded-lg bg-surface-container border border-outline-variant/30">
+<button class="px-3 py-1 rounded-md bg-surface-container-high text-on-surface font-body-sm text-body-sm font-medium">Tất cả</button>
+<button class="px-3 py-1 rounded-md text-on-surface-variant hover:text-on-surface font-body-sm text-body-sm">Douyin</button>
+<button class="px-3 py-1 rounded-md text-on-surface-variant hover:text-on-surface font-body-sm text-body-sm">YT Shorts</button>
+<button class="px-3 py-1 rounded-md text-on-surface-variant hover:text-on-surface font-body-sm text-body-sm">Bilibili</button>
+</div>
+</section>
+<!-- Curated Editorial 9:16 Portrait Poster Grid -->
+<section class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4">
+<!-- Card 1 -->
+<article class="group flex flex-col rounded-xl bg-surface-container border border-outline-variant/35 hover:border-primary-container/60 overflow-hidden transition-all">
+<div class="relative aspect-[9/16] w-full overflow-hidden bg-surface-container-lowest">
+<img alt="Serum dropper bottle" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Vertical 9:16 editorial close-up of a minimalist amber glass skincare serum dropper bottle resting on dark obsidian slate stone, illuminated by warm studio rim lighting and soft coral reflections, crisp commercial beauty videography aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDofzwfItQJoNYjOo-ioSptSxkNytF5OFtWRGkuQbXdaJckP1UTq5sCS445I-WHi4ZeadocYSpgngylScYADWoEyVXVDTu2ktBSISiH9zkNo76fejpy1ktUfjDEwRMY036ksm1QgGcbRjh4h4cCXlJoNJaPk2zMilE0it6W-neuiGJeaO3A7qC6rVnTpGgZ9f2Cmri614YecQgDke3EAEkH81VHcJkdG2D1epIfpBLYU9RM1HG2a7IbxaXv-e4e1A"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/90 via-transparent to-surface-container-lowest/40"></div>
+<!-- Top Badges -->
+<div class="absolute top-2.5 left-2.5 flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-lowest/85 backdrop-blur-sm border border-outline-variant/40 font-label-mono-sm text-label-mono-sm text-secondary">Douyin</span>
+<span class="px-1.5 py-0.5 rounded-full bg-surface-container-lowest/85 backdrop-blur-sm border border-outline-variant/40 font-label-mono-sm text-label-mono-sm text-on-surface-variant">1080x1920</span>
+</div>
+<span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-full bg-surface-container-lowest/85 backdrop-blur-sm border border-outline-variant/40 font-label-mono-sm text-label-mono-sm text-on-surface">00:34</span>
+</div>
+<div class="p-3 flex flex-col gap-2.5">
+<div>
+<h3 class="font-body-md text-body-md font-semibold text-on-surface line-clamp-2 leading-snug">Review Serum Vitamin C sáng da chỉ sau 7 ngày — Texture cận cảnh</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">@linh_skincare_lab</p>
+</div>
+<div class="grid grid-cols-2 gap-2 pt-1">
+<button class="py-1.5 px-2 rounded-lg bg-surface-container-high hover:bg-surface-bright border border-outline-variant/40 text-on-surface font-body-sm text-body-sm font-medium transition-all active:scale-95">Xem trước</button>
+<button class="py-1.5 px-2 rounded-lg bg-primary-container hover:bg-primary-container/90 text-on-primary-fixed font-body-sm text-body-sm font-semibold transition-all active:scale-95">Chọn / Tải</button>
+</div>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="group flex flex-col rounded-xl bg-surface-container border border-outline-variant/35 hover:border-primary-container/60 overflow-hidden transition-all">
+<div class="relative aspect-[9/16] w-full overflow-hidden bg-surface-container-lowest">
+<img alt="Mechanical keyboard setup" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Vertical 9:16 cinematic shot of a sleek matte black mechanical keyboard with warm coral keycap accents on an obsidian desk mat, dramatic overhead studio lighting, high-precision tech review aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiH-ESvVbWhraCq-8NSRAGa7sowmkqHCejhCPmmbusbtvNsGb4WQpy5Pcu57OILtl4t5hHMFd-xfFm-90CarFIKMtItnCtpF95f7UQj1SowLJotbzdtjMtV7HaFR8hDVQVq3PCIixLphUIRW0WyG0ApaNWfObgvCmmSUZY8hZnkXsV5KEdkuGO--lCsoT-OsFyj_Mf9nkZbtalkVNGlXfKWIJncYek3n-rJmsun6tV9-VSpPmHCUgNTStkEf_wJQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/90 via-transparent to-surface-container-lowest/40"></div>
+<div class="absolute top-2.5 left-2.5 flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-lowest/85 backdrop-blur-sm border border-outline-variant/40 font-label-mono-sm text-label-mono-sm text-primary">Bilibili</span>
+<span class="px-1.5 py-0.5 rounded-full bg-surface-container-lowest/85 backdrop-blur-sm border border-outline-variant/40 font-label-mono-sm text-label-mono-sm text-on-surface-variant">1080x1920</span>
+</div>
+<span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-full bg-surface-container-lowest/85 backdrop-blur-sm border border-outline-variant/40 font-label-mono-sm text-label-mono-sm text-on-surface">00:48</span>
+</div>
+<div class="p-3 flex flex-col gap-2.5">
+<div>
+<h3 class="font-body-md text-body-md font-semibold text-on-surface line-clamp-2 leading-snug">Unboxing Bàn phím cơ Custom 75% Aluminum — Sound test ASMR</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">@tech_obsidian</p>
+</div>
+<div class="grid grid-cols-2 gap-2 pt-1">
+<button class="py-1.5 px-2 rounded-lg bg-surface-container-high hover:bg-surface-bright border border-outline-variant/40 text-on-surface font-body-sm text-body-sm font-medium transition-all active:scale-95">Xem trước</button>
+<button class="py-1.5 px-2 rounded-lg bg-primary-container hover:bg-primary-container/90 text-on-primary-fixed font-body-sm text-body-sm font-semibold transition-all active:scale-95">Chọn / Tải</button>
+</div>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="group flex flex-col rounded-xl bg-surface-container border border-outline-variant/35 hover:border-primary-container/60 overflow-hidden transition-all">
+<div class="relative aspect-[9/16] w-full overflow-hidden bg-surface-container-lowest">
+<img alt="Minimalist coffee pour-over" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Vertical 9:16 aesthetic lifestyle shot of a modern minimalist espresso pour-over coffee bar in a dark moody kitchen, steam rising through warm directional sunlight, rich dark tones with subtle amber highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxy2HCozqevkvLF1IaJNhqUkD_X7_7KMvNHAq4v6KWxUon9mRLXHJ1RK7nCx1JSGObzoLbdmPC8D9R_JNov4KCEXiWbPjWV_G67Y7B_Z-WsMpxvuXddGsErzVgexPE5-zOpXiVpR-wegK0yqVvFhxoEp49jSaEr0EBZcngaE59Vawh6EoLcCJZN7F8TTi2nVZMDvC-WvEuJTUsL3OFPLfvp0kC8GJzPuePn47U0-t6fiwrxGgAblMayavkSDwTLw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/90 via-transparent to-surface-container-lowest/40"></div>
+<div class="absolute top-2.5 left-2.5 flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-lowest/85 backdrop-blur-sm border border-outline-variant/40 font-label-mono-sm text-label-mono-sm text-error">YT Shorts</span>
+<span class="px-1.5 py-0.5 rounded-full bg-surface-container-lowest/85 backdrop-blur-sm border border-outline-variant/40 font-label-mono-sm text-label-mono-sm text-on-surface-variant">1080x1920</span>
+</div>
+<span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-full bg-surface-container-lowest/85 backdrop-blur-sm border border-outline-variant/40 font-label-mono-sm text-label-mono-sm text-on-surface">00:26</span>
+</div>
+<div class="p-3 flex flex-col gap-2.5">
+<div>
+<h3 class="font-body-md text-body-md font-semibold text-on-surface line-clamp-2 leading-snug">Morning Coffee Routine tại nhà với máy pha Espresso mini</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">@minimal_brew</p>
+</div>
+<div class="grid grid-cols-2 gap-2 pt-1">
+<button class="py-1.5 px-2 rounded-lg bg-surface-container-high hover:bg-surface-bright border border-outline-variant/40 text-on-surface font-body-sm text-body-sm font-medium transition-all active:scale-95">Xem trước</button>
+<button class="py-1.5 px-2 rounded-lg bg-primary-container hover:bg-primary-container/90 text-on-primary-fixed font-body-sm text-body-sm font-semibold transition-all active:scale-95">Chọn / Tải</button>
+</div>
+</div>
+</article>
+<!-- Card 4 -->
+<article class="group flex flex-col rounded-xl bg-surface-container border border-outline-variant/35 hover:border-primary-container/60 overflow-hidden transition-all">
+<div class="relative aspect-[9/16] w-full overflow-hidden bg-surface-container-lowest">
+<img alt="Wireless headphones" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Vertical 9:16 high-contrast commercial product shot of wireless noise-canceling headphones floating above a dark matte obsidian pedestal, rim-lit with warm coral and cool slate light, sleek industrial design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJ5lt9DMLpmGJVhKHQjE_lOkqU_kOWQKtTTP0EDkp7ejRKK2h2RJ4B5inWahsl4f-ImYpPPHPiGuDwRz4Rmnh-zb6fsy_w7npJ_vieV1oVewe1g7yiHElZkd6Is7EGqC-qMmT1k_2HNQH3ALT6lHzuNiIKvDtiXnWbAtZASXj-mfMGh34QvXCaAZLAqAHyhXScAUxn56GVLHDmNpnAVWBRvFvRFSBIU2H_bU6bAXM3wNiEgX6hQmtxfpmyvLg-jg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/90 via-transparent to-surface-container-lowest/40"></div>
+<div class="absolute top-2.5 left-2.5 flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-lowest/85 backdrop-blur-sm border border-outline-variant/40 font-label-mono-sm text-label-mono-sm text-secondary">Douyin</span>
+<span class="px-1.5 py-0.5 rounded-full bg-surface-container-lowest/85 backdrop-blur-sm border border-outline-variant/40 font-label-mono-sm text-label-mono-sm text-on-surface-variant">1080x1920</span>
+</div>
+<span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-full bg-surface-container-lowest/85 backdrop-blur-sm border border-outline-variant/40 font-label-mono-sm text-label-mono-sm text-on-surface">00:41</span>
+</div>
+<div class="p-3 flex flex-col gap-2.5">
+<div>
+<h3 class="font-body-md text-body-md font-semibold text-on-surface line-clamp-2 leading-snug">Tai nghe chống ồn ANC thế hệ mới — Test thực tế ngoài phố</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">@audio_daily_vn</p>
+</div>
+<div class="grid grid-cols-2 gap-2 pt-1">
+<button class="py-1.5 px-2 rounded-lg bg-surface-container-high hover:bg-surface-bright border border-outline-variant/40 text-on-surface font-body-sm text-body-sm font-medium transition-all active:scale-95">Xem trước</button>
+<button class="py-1.5 px-2 rounded-lg bg-primary-container hover:bg-primary-container/90 text-on-primary-fixed font-body-sm text-body-sm font-semibold transition-all active:scale-95">Chọn / Tải</button>
+</div>
+</div>
+</article>
+<!-- Card 5 -->
+<article class="group flex flex-col rounded-xl bg-surface-container border border-outline-variant/35 hover:border-primary-container/60 overflow-hidden transition-all">
+<div class="relative aspect-[9/16] w-full overflow-hidden bg-surface-container-lowest">
+<img alt="Luxury cosmetic editorial" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Vertical 9:16 macro beauty shot of a luxury matte lipstick and compact mirror on dark reflective obsidian glass, soft studio diffused lighting with warm coral highlights, high-end cosmetic editorial video." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBse20nW4ch8O5UP6MhAmrqHyQFUny7ANqJXjpPuQFvmWO8y1iyYz255ERBVvq7FQS9x6Obfaa44E7lfVC8zFP5PT25GstHLdfW-U0lO1icZHxL8fyHLh7id2YUCnvxZnm8mWMGlIzYQnvfeSz2qlziKMMznDG7M_8WlRIG6Zr3j92vnbR1zDo6ba-LVw27af-UnGcCLTPIIhhuzRRoYmsFbNXe1jpWOziz8wmvnGxHhTP8e8ssNKdzYsr9vo3_lw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/90 via-transparent to-surface-container-lowest/40"></div>
+<div class="absolute top-2.5 left-2.5 flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-lowest/85 backdrop-blur-sm border border-outline-variant/40 font-label-mono-sm text-label-mono-sm text-error">YT Shorts</span>
+<span class="px-1.5 py-0.5 rounded-full bg-surface-container-lowest/85 backdrop-blur-sm border border-outline-variant/40 font-label-mono-sm text-label-mono-sm text-on-surface-variant">1080x1920</span>
+</div>
+<span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-full bg-surface-container-lowest/85 backdrop-blur-sm border border-outline-variant/40 font-label-mono-sm text-label-mono-sm text-on-surface">00:19</span>
+</div>
+<div class="p-3 flex flex-col gap-2.5">
+<div>
+<h3 class="font-body-md text-body-md font-semibold text-on-surface line-clamp-2 leading-snug">Swatch 5 màu son lì mịn môi Tone Đất cực tôn da</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">@beauty_atelier</p>
+</div>
+<div class="grid grid-cols-2 gap-2 pt-1">
+<button class="py-1.5 px-2 rounded-lg bg-surface-container-high hover:bg-surface-bright border border-outline-variant/40 text-on-surface font-body-sm text-body-sm font-medium transition-all active:scale-95">Xem trước</button>
+<button class="py-1.5 px-2 rounded-lg bg-primary-container hover:bg-primary-container/90 text-on-primary-fixed font-body-sm text-body-sm font-semibold transition-all active:scale-95">Chọn / Tải</button>
+</div>
+</div>
+</article>
+</section>
+</main>
+</div>
+<script>
+    // Segmented Mode Switch interaction
+    const modeButtons = document.querySelectorAll('.mode-switch-btn');
+    const searchInput = document.getElementById('search-input');
+
+    modeButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        modeButtons.forEach(b => {
+          b.classList.remove('bg-surface-container-high', 'text-on-surface', 'font-semibold');
+          b.classList.add('text-on-surface-variant');
+        });
+        btn.classList.add('bg-surface-container-high', 'text-on-surface', 'font-semibold');
+        btn.classList.remove('text-on-surface-variant');
+
+        if (btn.id === 'mode-image') {
+          searchInput.placeholder = 'Kéo thả ảnh sản phẩm vào đây hoặc dán URL ảnh để AI phân tích...';
+        } else {
+          searchInput.placeholder = 'Nhập từ khóa sản phẩm, niche hoặc dán link video...';
+        }
+      });
+    });
+
+    // Platform Filter Pills multi-select interaction
+    const platformPills = document.querySelectorAll('.platform-pill');
+    platformPills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        const isActive = pill.classList.contains('active');
+        if (isActive) {
+          pill.classList.remove('active', 'bg-surface-container-high', 'border-primary-container/60', 'text-on-surface');
+          pill.classList.add('bg-surface-container-lowest', 'border-outline-variant/40', 'text-on-surface-variant');
+        } else {
+          pill.classList.add('active', 'bg-surface-container-high', 'border-primary-container/60', 'text-on-surface');
+          pill.classList.remove('bg-surface-container-lowest', 'border-outline-variant/40', 'text-on-surface-variant');
+        }
+      });
+    });
+  </script>
+</body></html>
